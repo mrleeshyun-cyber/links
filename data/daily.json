@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-11-29",
+      "name": "신일 가열식 가습기, SUH-R3000FR",
+      "price": "43,050원",
+      "note": "2.3L 물통 · 시간당 300cc · 세척 편리성 만족 82%",
+      "url": "https://link.coupang.com/a/i4vGJpjMtg?subId=daily_1_percent_b",
+      "featured": true,
+      "price_note": "와우쿠폰가 · 일반 할인가 46,900원",
+      "post": "https://www.instagram.com/reel/DgUkWlHht0P/"
+    },
+    {
+      "date": "2026-11-29",
       "name": "에어보나 판넬식 접이식 파티션 히터, AB-992PH",
       "price": "9,760원",
       "note": "책상 아래 발밑만 따뜻하게, 접어서 보관",
       "url": "https://link.coupang.com/a/i3FZPiauaq?subId=daily_1_percent_b",
-      "featured": true,
       "price_note": "첫 구매 쿠폰가 · 상품평 2,208개",
       "post": "https://www.instagram.com/p/DgTSdiaN9cu/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/i2QvkO7BXp?subId=daily_1_percent_b",
       "price_note": "정가 54,900원 · 첫 구매 쿠폰 1일 남음",
       "post": "https://www.instagram.com/p/DgR_r9tBFYg/"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트",
-      "price": "39,990원",
-      "note": "보일러 올리기 아까운 아침, 한 곳만 데우기",
-      "url": "https://link.coupang.com/a/i102iGoY6C?subId=daily_1_percent_b",
-      "price_note": "정가 111,000원 · 상품평 7,014개",
-      "post": "https://www.instagram.com/p/DgQtOzrE2ZO/"
     }
   ],
   "updated": "2026-11-29"

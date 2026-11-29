@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-11-29",
+      "name": "닥터웰 발 마사지, DR-3020",
+      "price": "44,800원",
+      "note": "걷고 나서 저녁 15분, 발바닥 풀기 · 상품평 335개 · 편리성 만족 87%",
+      "url": "https://link.coupang.com/a/i4vIjYfquq?subId=wellness_plz",
+      "featured": true,
+      "price_note": "첫 구매 쿠폰 30,000원 적용가",
+      "post": "https://www.instagram.com/reel/DgUkrjDKS1P/"
+    },
+    {
+      "date": "2026-11-29",
       "name": "테슬테즐 전기 온열 무릎 찜질기 프리미엄형, PK-A1",
       "price": "14,010원",
       "note": "아침 계단 앞에서 시큰한 무릎, 15분 따뜻하게",
       "url": "https://link.coupang.com/a/i3FYCHBz5w?subId=wellness_plz",
-      "featured": true,
       "price_note": "첫 구매 쿠폰가 · 평점 4.5",
       "post": "https://www.instagram.com/p/DgTSI5wKGX-/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/i2QwJGnpHo?subId=wellness_plz",
       "price_note": "정가 19,800원 · 첫 구매 쿠폰 1일 남음",
       "post": "https://www.instagram.com/p/DgSAIbIqWXN/"
-    },
-    {
-      "date": "2026-11-28",
-      "name": "종근당건강 관절연골 뮤코다당단백 콘드로이친, 60정, 3개",
-      "price": "33,400원",
-      "note": "뛰고 나서 계단이 무서울 때, 하루 한 알",
-      "url": "https://link.coupang.com/a/i105I2odLo?subId=wellness_plz",
-      "price_note": "첫 구매 쿠폰 30,000원 · 상품평 6,324개",
-      "post": "https://www.instagram.com/p/DgQtm38kkSl/"
     }
   ],
   "updated": "2026-11-29"
