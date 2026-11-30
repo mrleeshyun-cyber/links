@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-11-30",
+      "name": "양과말 무압박 수면양말 4P",
+      "price": "7,900원",
+      "note": "밤에 발이 시려 잠이 얕을 때, 발목 안 조이는 수면양말",
+      "url": "https://link.coupang.com/a/i6gDKQQN3c?subId=wellness_plz",
+      "featured": true,
+      "price_note": "상품평 242개 · 75% · 내일(화) 도착",
+      "post": "https://www.instagram.com/p/DgXTE52KT0_/"
+    },
+    {
+      "date": "2026-11-30",
       "name": "나인에프엑스 겨울 바라클라바 후드넥워머",
       "price": "13,800원",
       "note": "겨울 러닝 때 목·귀·얼굴 옆을 한 번에 덮는 얇은 기모",
       "url": "https://link.coupang.com/a/i5kPjsy58u?subId=wellness_plz",
-      "featured": true,
       "price_note": "상품평 9,922개 · 최고 77% · 내일(화) 도착",
       "post": "https://www.instagram.com/reel/DgV3JKYKl17/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/i4vIjYfquq?subId=wellness_plz",
       "price_note": "첫 구매 쿠폰 30,000원 적용가",
       "post": "https://www.instagram.com/reel/DgUkrjDKS1P/"
-    },
-    {
-      "date": "2026-11-29",
-      "name": "테슬테즐 전기 온열 무릎 찜질기 프리미엄형, PK-A1",
-      "price": "14,010원",
-      "note": "아침 계단 앞에서 시큰한 무릎, 15분 따뜻하게",
-      "url": "https://link.coupang.com/a/i3FYCHBz5w?subId=wellness_plz",
-      "price_note": "첫 구매 쿠폰가 · 평점 4.5",
-      "post": "https://www.instagram.com/p/DgTSI5wKGX-/"
     }
   ],
   "updated": "2026-11-30"
