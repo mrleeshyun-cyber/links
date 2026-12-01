@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-01",
+      "name": "코멧 국내생산 감성 단열뽁뽁이",
+      "price": "7,990원",
+      "note": "3중 단열 에어캡 · 물만 뿌려 부착 · 100cm x 5m",
+      "url": "https://link.coupang.com/a/i7O3XnQHIG?subId=daily_1_percent_b",
+      "featured": true,
+      "price_note": "정가 22,900원 · 65% 할인",
+      "post": "https://www.instagram.com/p/DgZt6KOuKxg/"
+    },
+    {
+      "date": "2026-12-01",
       "name": "코멧 홈 포근 플리스 똑딱이 담요",
       "price": "9,480원",
       "note": "어깨에 걸고 단추만 채우는 똑딱이 담요, 두 손은 자유롭게",
       "url": "https://link.coupang.com/a/i6ZF5pEVDE?subId=daily_1_percent_b",
-      "featured": true,
       "price_note": "상품평 6,104개 · 최고 87% · 내일 도착",
       "post": "https://www.instagram.com/p/DgYbU-RPUZP/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/i6gyCl71lQ?subId=daily_1_percent_b",
       "price_note": "정가 24,900원 · 상품평 2,039개 · 무료배송",
       "post": "https://www.instagram.com/p/DgXTeelh8LA/"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "타이트엔드 킬러웨일 기모 다리토시 레그워머",
-      "price": "15,320원",
-      "note": "책상 밑에서 발목부터 허벅지까지, 고리로 흘러내림 방지",
-      "url": "https://link.coupang.com/a/i5k2GGRHfE?subId=daily_1_percent_b",
-      "price_note": "1개당 7,660원 · 상품평 514개 · 내일(화) 도착",
-      "post": "https://www.instagram.com/reel/DgV3aNfN31Y/"
     }
   ],
   "updated": "2026-12-01"

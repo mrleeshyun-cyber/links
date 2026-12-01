@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-01",
+      "name": "러너스픽 울트라 씬 겨울 러닝 장갑",
+      "price": "11,900원",
+      "note": "얇은 기모 안감 · 손목 벨크로 · 스마트폰 터치",
+      "url": "https://link.coupang.com/a/i7O6qvioMe?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 15,800원 · 24% 할인",
+      "post": "https://www.instagram.com/p/DgZth_RKLzO/"
+    },
+    {
+      "date": "2026-12-01",
       "name": "스노이힐 플리스 보온 방한 귀마개",
       "price": "22,800원",
       "note": "겨울 러닝 귀 보호, 벨크로로 머리에 맞춰 조절하는 플리스 밴드",
       "url": "https://link.coupang.com/a/i6ZBh61b4u?subId=wellness_plz",
-      "featured": true,
       "price_note": "정가 26,800원 · 상품평 33개 · 최고 91%",
       "post": "https://www.instagram.com/p/DgYbnouqLxM/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/i6gDKQQN3c?subId=wellness_plz",
       "price_note": "상품평 242개 · 75% · 내일(화) 도착",
       "post": "https://www.instagram.com/p/DgXTE52KT0_/"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "나인에프엑스 겨울 바라클라바 후드넥워머",
-      "price": "13,800원",
-      "note": "겨울 러닝 때 목·귀·얼굴 옆을 한 번에 덮는 얇은 기모",
-      "url": "https://link.coupang.com/a/i5kPjsy58u?subId=wellness_plz",
-      "price_note": "상품평 9,922개 · 최고 77% · 내일(화) 도착",
-      "post": "https://www.instagram.com/reel/DgV3JKYKl17/"
     }
   ],
   "updated": "2026-12-01"
