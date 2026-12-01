@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-02",
+      "name": "소싱 제로 신발 건조기 DSHJ-S-1904",
+      "price": "23,220원",
+      "note": "신발 안쪽에 꽂아 두면 1분 만에 150도, 4시간 뒤 자동 종료",
+      "url": "https://link.coupang.com/a/i8EFLRLGlU?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 35,900원 · 상품평 3,483개 · 로켓배송 · 내일(목) 도착",
+      "post": "https://www.instagram.com/p/DgbAjm6q43z/"
+    },
+    {
       "date": "2026-12-01",
       "name": "러너스픽 울트라 씬 겨울 러닝 장갑",
       "price": "11,900원",
       "note": "얇은 기모 안감 · 손목 벨크로 · 스마트폰 터치",
       "url": "https://link.coupang.com/a/i7O6qvioMe?subId=wellness_plz",
-      "featured": true,
       "price_note": "정가 15,800원 · 24% 할인 · 로켓 19,800원 이상 무료배송",
       "post": "https://www.instagram.com/p/DgZth_RKLzO/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/i6ZBh61b4u?subId=wellness_plz",
       "price_note": "정가 26,800원 · 상품평 33개 · 최고 91%",
       "post": "https://www.instagram.com/p/DgYbnouqLxM/"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "양과말 무압박 수면양말 4P",
-      "price": "7,900원",
-      "note": "밤에 발이 시려 잠이 얕을 때, 발목 안 조이는 수면양말",
-      "url": "https://link.coupang.com/a/i6gDKQQN3c?subId=wellness_plz",
-      "price_note": "상품평 242개 · 75% · 내일(화) 도착",
-      "post": "https://www.instagram.com/p/DgXTE52KT0_/"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

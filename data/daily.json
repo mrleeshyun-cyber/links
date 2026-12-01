@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-02",
+      "name": "아이보우 스마트 온열 데스크 마우스 전기 매트 IVHP-M100",
+      "price": "23,950원",
+      "note": "책상 위 800mm 온열 매트, 다이얼 0~45도 · 4시간 자동 종료",
+      "url": "https://link.coupang.com/a/i8EGIcoW04?subId=daily_1_percent_b",
+      "featured": true,
+      "price_note": "정가 33,950원 · 상품평 554개 · 로켓배송 · 내일(목) 도착",
+      "post": "https://www.instagram.com/p/DgbA9eIhAzW/"
+    },
+    {
       "date": "2026-12-01",
       "name": "코멧 국내생산 감성 단열뽁뽁이",
       "price": "7,990원",
       "note": "3중 단열 에어캡 · 물만 뿌려 부착 · 100cm x 5m",
       "url": "https://link.coupang.com/a/i7O3XnQHIG?subId=daily_1_percent_b",
-      "featured": true,
       "price_note": "정가 22,900원 · 65% 할인 · 로켓 19,800원 이상 무료배송",
       "post": "https://www.instagram.com/p/DgZt6KOuKxg/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/i6ZF5pEVDE?subId=daily_1_percent_b",
       "price_note": "상품평 6,104개 · 최고 87% · 내일 도착",
       "post": "https://www.instagram.com/p/DgYbU-RPUZP/"
-    },
-    {
-      "date": "2026-11-30",
-      "name": "슈퍼카미트 방한 털 슬리퍼",
-      "price": "19,200원",
-      "note": "찬 마루·욕실 바닥에서 발바닥 지키는 푹신 방수 슬리퍼",
-      "url": "https://link.coupang.com/a/i6gyCl71lQ?subId=daily_1_percent_b",
-      "price_note": "정가 24,900원 · 상품평 2,039개 · 무료배송",
-      "post": "https://www.instagram.com/p/DgXTeelh8LA/"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
