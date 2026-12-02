@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-02",
+      "name": "제스파 국내제조 전기 온열 찜질기 (SHP6751)",
+      "price": "25,400원",
+      "note": "1~4단 온도조절 · 4시간 타이머 · KC 안전인증",
+      "url": "https://link.coupang.com/a/i9tVEuQV08?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 110,000원 · 와우쿠폰가",
+      "post": "https://www.instagram.com/p/DgcTskiKBun/"
+    },
+    {
+      "date": "2026-12-02",
       "name": "소싱 제로 신발 건조기 DSHJ-S-1904",
       "price": "23,220원",
       "note": "신발 안쪽에 꽂아 두면 1분 만에 150도, 4시간 뒤 자동 종료",
       "url": "https://link.coupang.com/a/i8EFLRLGlU?subId=wellness_plz",
-      "featured": true,
       "price_note": "정가 35,900원 · 상품평 3,483개 · 로켓배송 · 내일(목) 도착",
       "post": "https://www.instagram.com/p/DgbAjm6q43z/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/i7O6qvioMe?subId=wellness_plz",
       "price_note": "정가 15,800원 · 24% 할인 · 로켓 19,800원 이상 무료배송",
       "post": "https://www.instagram.com/p/DgZth_RKLzO/"
-    },
-    {
-      "date": "2026-12-01",
-      "name": "스노이힐 플리스 보온 방한 귀마개",
-      "price": "22,800원",
-      "note": "겨울 러닝 귀 보호, 벨크로로 머리에 맞춰 조절하는 플리스 밴드",
-      "url": "https://link.coupang.com/a/i6ZBh61b4u?subId=wellness_plz",
-      "price_note": "정가 26,800원 · 상품평 33개 · 최고 91%",
-      "post": "https://www.instagram.com/p/DgYbnouqLxM/"
     }
   ],
   "updated": "2026-12-02"
