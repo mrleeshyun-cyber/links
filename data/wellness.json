@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-03",
+      "name": "겨울 방한 기모 무릎 보온 보호대",
+      "price": "12,500원",
+      "note": "기모 안감 + 고정 스트랩, 걸어도 흘러내리지 않아요",
+      "url": "https://link.coupang.com/a/ja84iAYNnU?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 21,000원 · 40% 할인",
+      "post": "https://www.instagram.com/p/Dge4NykqSX4/"
+    },
+    {
+      "date": "2026-12-03",
       "name": "홈플래닛 무선 목 어깨 마사지기 V-NM01",
       "price": "17,890원",
       "note": "6개 마사지볼 · 40/45℃ 온열 · 한 번 충전에 최대 120분",
       "url": "https://link.coupang.com/a/jajwRd3CRo?subId=wellness_plz",
-      "featured": true,
       "price_note": "와우쿠폰가 · 정가 49,000원 · 상품평 2,458개",
       "post": "https://www.instagram.com/reel/DgdnM6aKDLv/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/i9tVEuQV08?subId=wellness_plz",
       "price_note": "정가 110,000원 · 와우쿠폰가",
       "post": "https://www.instagram.com/p/DgcTskiKBun/"
-    },
-    {
-      "date": "2026-12-02",
-      "name": "소싱 제로 신발 건조기 DSHJ-S-1904",
-      "price": "23,220원",
-      "note": "신발 안쪽에 꽂아 두면 1분 만에 150도, 4시간 뒤 자동 종료",
-      "url": "https://link.coupang.com/a/i8EFLRLGlU?subId=wellness_plz",
-      "price_note": "정가 35,900원 · 상품평 3,483개 · 로켓배송 · 내일(목) 도착",
-      "post": "https://www.instagram.com/p/DgbAjm6q43z/"
     }
   ],
   "updated": "2026-12-03"
