@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-04",
+      "name": "코멧 아웃도어 논슬립 체인 아이젠",
+      "price": "14,990원",
+      "note": "빙판길·눈길에 신발 밑에 채우는 12포인트 체인 아이젠",
+      "url": "https://link.coupang.com/a/jbYmKXKWt2?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 35,000원 · 57% 할인 · 상품평 6,443개",
+      "post": "https://www.instagram.com/p/DggKbZlKWgV/"
+    },
+    {
       "date": "2026-12-03",
       "name": "겨울 방한 기모 무릎 보온 보호대",
       "price": "12,500원",
       "note": "기모 안감 + 고정 스트랩, 걸어도 흘러내리지 않아요",
       "url": "https://link.coupang.com/a/ja84iAYNnU?subId=wellness_plz",
-      "featured": true,
       "price_note": "정가 21,000원 · 40% 할인",
       "post": "https://www.instagram.com/p/Dge4NykqSX4/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/jajwRd3CRo?subId=wellness_plz",
       "price_note": "와우쿠폰가 · 정가 49,000원 · 상품평 2,458개",
       "post": "https://www.instagram.com/reel/DgdnM6aKDLv/"
-    },
-    {
-      "date": "2026-12-02",
-      "name": "제스파 국내제조 전기 온열 찜질기 (SHP6751)",
-      "price": "25,400원",
-      "note": "1~4단 온도조절 · 4시간 타이머 · KC 안전인증",
-      "url": "https://link.coupang.com/a/i9tVEuQV08?subId=wellness_plz",
-      "price_note": "정가 110,000원 · 와우쿠폰가",
-      "post": "https://www.instagram.com/p/DgcTskiKBun/"
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
