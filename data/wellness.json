@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-04",
+      "name": "코멧 깔창핫팩 260mm 30세트",
+      "price": "17,990원",
+      "note": "신발 깔창 자리에 붙이는 겨울 발 보온 핫팩",
+      "url": "https://link.coupang.com/a/jcNEJUspSS?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 24,500원 · 26% 할인 · 로켓배송",
+      "post": "https://www.instagram.com/p/DghctUEKOHQ/"
+    },
+    {
+      "date": "2026-12-04",
       "name": "코멧 아웃도어 논슬립 체인 아이젠",
       "price": "14,990원",
       "note": "빙판길·눈길에 신발 밑에 채우는 12포인트 체인 아이젠",
       "url": "https://link.coupang.com/a/jbYmKXKWt2?subId=wellness_plz",
-      "featured": true,
       "price_note": "정가 35,000원 · 57% 할인 · 상품평 6,443개",
       "post": "https://www.instagram.com/p/DggKbZlKWgV/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/ja84iAYNnU?subId=wellness_plz",
       "price_note": "정가 21,000원 · 40% 할인",
       "post": "https://www.instagram.com/p/Dge4NykqSX4/"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "홈플래닛 무선 목 어깨 마사지기 V-NM01",
-      "price": "17,890원",
-      "note": "6개 마사지볼 · 40/45℃ 온열 · 한 번 충전에 최대 120분",
-      "url": "https://link.coupang.com/a/jajwRd3CRo?subId=wellness_plz",
-      "price_note": "와우쿠폰가 · 정가 49,000원 · 상품평 2,458개",
-      "post": "https://www.instagram.com/reel/DgdnM6aKDLv/"
     }
   ],
   "updated": "2026-12-04"
