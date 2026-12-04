@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-05",
+      "name": "충전식 손난로 양손 듀얼 세트",
+      "price": "20,540원",
+      "note": "장갑 위에 하나씩 쥐는 겨울 러닝 손 보온",
+      "url": "https://link.coupang.com/a/jdDkR0lyHA?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 25,000원 · 17% 할인 · 로켓배송",
+      "post": "https://www.instagram.com/p/DgivREYqwPJ/"
+    },
+    {
       "date": "2026-12-04",
       "name": "코멧 깔창핫팩 260mm 30세트",
       "price": "17,990원",
       "note": "신발 깔창 자리에 붙이는 겨울 발 보온 핫팩",
       "url": "https://link.coupang.com/a/jcNEJUspSS?subId=wellness_plz",
-      "featured": true,
       "price_note": "정가 24,500원 · 26% 할인 · 로켓배송",
       "post": "https://www.instagram.com/p/DghctUEKOHQ/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/jbYmKXKWt2?subId=wellness_plz",
       "price_note": "정가 35,000원 · 57% 할인 · 상품평 6,443개",
       "post": "https://www.instagram.com/p/DggKbZlKWgV/"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "겨울 방한 기모 무릎 보온 보호대",
-      "price": "12,500원",
-      "note": "기모 안감 + 고정 스트랩, 걸어도 흘러내리지 않아요",
-      "url": "https://link.coupang.com/a/ja84iAYNnU?subId=wellness_plz",
-      "price_note": "정가 21,000원 · 40% 할인",
-      "post": "https://www.instagram.com/p/Dge4NykqSX4/"
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
