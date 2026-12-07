@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-07",
+      "name": "탐사 6중 단열뽁뽁이 100×500cm",
+      "price": "15,720원",
+      "note": "6중 2겹 · 물만 뿌려 붙이는 단열",
+      "url": "https://link.coupang.com/a/jhMuBsr6yq?subId=daily_1_percent_b",
+      "featured": true,
+      "price_note": "와우할인가 · 정가 38,500원",
+      "post": "https://www.instagram.com/p/DgpKNeYhNqY/"
+    },
+    {
+      "date": "2026-12-07",
       "name": "고스 2 in 1 미니온풍기 GH-07W",
       "price": "18,140원",
       "note": "책상 밑 PTC 온풍 · 송풍 겸용",
       "url": "https://link.coupang.com/a/jgW9lrUmrY?subId=daily_1_percent_b",
-      "featured": true,
       "price_note": "정가 30,000원 · 상품평 965개 · 최고 82%",
       "post": "https://www.instagram.com/reel/Dgn3ujbB8Vg/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/jf8n2GNkRM?subId=daily_1_percent_b",
       "price_note": "56% 할인 · 2개입 · 내일 12/7 도착",
       "post": "https://www.instagram.com/p/DgmmG1PhGVN/"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "로이젠 휴대용 USB 컵워머 (KC인증)",
-      "price": "27,600원",
-      "note": "컵 올리면 자동으로 켜지고 55도를 유지해요",
-      "url": "https://link.coupang.com/a/jfiwSACgi4?subId=daily_1_percent_b",
-      "price_note": "정가 55,000원 · 49% 할인 · 55도 유지",
-      "post": "https://www.instagram.com/p/DglVDwWhl0N/"
     }
   ],
   "updated": "2026-12-07"
