@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-12",
+      "name": "테팔 티타늄 1X 액티쿡 프라이팬 28cm",
+      "price": "29,900원",
+      "note": "코팅 긁힘 없이 오래 쓰는 프라이팬",
+      "url": "https://link.coupang.com/a/jpfgXY3sf6?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 77,300원 · 61% 할인",
+      "post": "https://www.instagram.com/p/Dg0vr29K8ec/"
+    },
+    {
       "date": "2026-12-11",
       "name": "홈플래닛 전동 멀티 다지기 믹서 2L, MC421A-CB",
       "price": "19,890원",
       "note": "양파·마늘 다지기용 2L 멀티 다지기",
       "url": "https://link.coupang.com/a/jop2cqXpkG?subId=wellness_plz",
-      "featured": true,
       "price_note": "정가 59,000원 · 66% 할인",
       "post": "https://www.instagram.com/wellness_plz/reel/DgzdzbMKUVq/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/jnAJ4yMnSu?subId=wellness_plz",
       "price_note": "겨울 전골·찌개용 3L · 유리 뚜껑",
       "post": "https://www.instagram.com/wellness_plz/reel/DgyLmFgKDnI/"
-    },
-    {
-      "date": "2026-12-10",
-      "name": "코멧 키친 유리 밀폐용기 세트 450ml 8개",
-      "price": "19,990원",
-      "note": "냉동밥·반찬 한 끼씩 소분해 두기 좋은 유리용기",
-      "url": "https://link.coupang.com/a/jmK84FjEKO?subId=wellness_plz",
-      "price_note": "정가 64,700원 · 69% 할인",
-      "post": "https://www.instagram.com/wellness_plz/reel/Dgw4lmfq3__/"
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
