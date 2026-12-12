@@ -1,0 +1,85 @@
+<p>12월 13일 일요일 아침, 안산 고잔동 기온은 2℃였어요. 낮에는 7℃까지 올라가지만 해가 지면 다시 1℃로 떨어지는 날이거든요. 다음 주 금요일과 토요일 아침은 영하 1도, 영하 2도 예보가 잡혀 있습니다. 이런 날 주머니에서 폰을 꺼내 활짝 펴는 순간, '쩍' 소리와 함께 화면 가운데에 하얀 줄이 생겼다는 이야기가 매년 겨울 반복돼요.</p>
+
+<div class="separator" style="clear: both; text-align: center;"><a href="https://mrleeshyun-cyber.github.io/links/assets/2026-12-13/g1_card.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" src="https://mrleeshyun-cyber.github.io/links/assets/2026-12-13/g1_card.jpg" width="100%" /></a></div>
+<p style="text-align: center; font-size: 13px; color: #7b879a;">삼성 안내 사용 온도 0~35℃, 보관 -10~50℃ · 삼성디스플레이 접힘 시험(상온 25도 50만 회 / 영하 20도 6만 회)</p>
+
+<h2>저는 갤럭시 Z 폴드8을 쓰는데, 겨울 아침엔 꺼내는 순서부터 달라요</h2>
+<p>저는 갤럭시 Z 폴드8을 쓰고 있고, 겨울에도 아침에 밖에서 걷거나 뛰는 편이에요. 그래서 폰이 찬 바깥 공기에 한 시간씩 그대로 노출되는 날이 많아요. 작년까지는 주머니에서 꺼내자마자 활짝 펴서 지도부터 확인했는데, 올해는 그 순서를 바꿨어요. 꺼내서 접힌 채로 1분쯤 손에 쥐고 있다가, 손바닥으로 감싸 온기를 준 다음에 천천히 펴는 식이죠.</p>
+<p>이렇게까지 하는 데는 이유가 있어요. 삼성 안내문에 적힌 숫자 두 개를 직접 열어서 확인했더니, 제가 겨울에 하던 행동이 딱 그 경계에 걸쳐 있었거든요.</p>
+
+<h2>삼성이 안내하는 숫자는 두 개, 0~35℃와 -10~50℃예요</h2>
+<p>삼성 독일 고객지원의 폴더블 안내문(2026년 9월 22일 업데이트)을 보면 Galaxy Z 폴드와 플립은 주변 온도 0℃에서 35℃ 사이에서 사용하고, -10℃에서 50℃ 사이에서 보관하라고 적혀 있어요. 갤럭시 배터리 안내도 적정 사용 온도로 같은 0~35℃를 들어요. 0℃보다 낮은 곳에서 오래 쓰면 배터리가 제 성능을 못 내서, 남은 잔량과 상관없이 전원이 꺼질 수 있다는 설명도 함께 붙어 있고요.</p>
+<p>여기서 많이 갈리는 지점이 하나 있어요. 요즘 폴더블은 추위에 강해졌다는 말과, 겨울엔 여전히 위험하다는 말이 같이 돌거든요. 둘 다 맞아요. 재료가 좋아진 건 사실이고, 약해지는 구간이 남아 있는 것도 사실이에요. 그 구간이 어디인지가 핵심입니다.</p>
+
+<h2>같은 화면이 25도에서 50만 번, 영하 20도에서 6만 번인 이유</h2>
+<p>12월 5일 국내 보도를 보면 삼성디스플레이가 공개한 접힘 시험 결과가 나와요. 폴더블 OLED 패널은 상온 25도에서 50만 번 접힘을 통과했고, 영하 20도 환경에서는 6만 번을 통과했어요. 하루 100번씩 접었다 펴는 사람을 기준으로 계산하면, 25도에서는 13.7년인데 영하 20도에서는 600일, 1년 8개월쯤이에요. 같은 화면인데 조건만 바뀌어도 여덟 배 넘게 차이가 나는 셈이죠.</p>
+
+<div class="separator" style="clear: both; text-align: center;"><a href="https://mrleeshyun-cyber.github.io/links/assets/2026-12-13/g2_test.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" src="https://mrleeshyun-cyber.github.io/links/assets/2026-12-13/g2_test.jpg" width="100%" /></a></div>
+<p style="text-align: center; font-size: 13px; color: #7b879a;">같은 패널의 접힘 시험 횟수 비교 · 하루 100번 기준으로 환산하면 13.7년과 1년 8개월</p>
+
+<p>이유는 화면을 붙잡고 있는 소재에 있어요. 접히는 부분은 유리처럼 단단한 판이 아니라, 30~50마이크로미터 두께의 아주 얇은 유리와 접착층, 보호층이 여러 겹으로 쌓인 구조예요. 찬 공기에 오래 노출되면 이 층이 굳으면서 유연성이 떨어져요. 굳은 상태에서 힘을 주면 늘어나지 못하고 그 자리에서 갈라지는 거죠.</p>
+<p>그래서 '추운 게 문제'가 아니에요. 차가워진 상태에서 힘을 주는 순간이 문제예요. 같은 영하 2도라도, 실내에서 꺼내 바로 편 폰과 밖에서 한 시간 있다가 편 폰은 상태가 전혀 다릅니다.</p>
+
+<h2>실제로 갈라진 사례에서 겹치는 장면 세 가지</h2>
+<p>2022년 2월 보도를 보면 갤럭시 Z 폴드3 사용자들의 사례가 나와요. 영하 8도 야외에서 폰을 펼치자 필름 안으로 공기가 들어갔고, 영하 5도에서 90도로 접어 세워 8분쯤 촬영한 뒤 펴자 화면 가운데에 검은 띠가 생겼대요. 당시 폴드3 액정 수리비는 최대 94만 원까지 나올 수 있다고 했고요.</p>
+<p>사례들을 나란히 놓으면 공통점이 세 가지로 줄어요. 첫째, 차가운 상태에서 한 번에 활짝 폈어요. 둘째, 반쯤 접힌 각도로 오래 두었다가 폈어요. 셋째, 접힌 채로 필름과 이물이 눌린 상태였어요. 지금 세대는 재료가 좋아졌지만 이 세 가지 습관은 그대로 위험합니다. 셋째는 겨울에 더 자주 생겨요. 장갑을 낀 채로 지갑과 폰을 같은 주머니에 넣게 되니까요.</p>
+
+<h2>표로 보는 온도별 행동, 5℃와 -10℃ 사이가 갈림길이에요</h2>
+<table style="border-collapse: collapse; width: 100%; font-size: 15px;">
+<thead>
+<tr style="background: #1f2d4d; color: #ffffff;">
+<th style="border: 1px solid #c8d2e2; padding: 9px 10px; text-align: left;">바깥 기온</th>
+<th style="border: 1px solid #c8d2e2; padding: 9px 10px; text-align: left;">폰 상태</th>
+<th style="border: 1px solid #c8d2e2; padding: 9px 10px; text-align: left;">그때 할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">5℃ 이상</td>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">권장 사용 범위 안</td>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">평소대로, 밖에서는 접어서 보관</td>
+</tr>
+<tr style="background: #f5f7fb;">
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">0~5℃</td>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">사용 범위 경계</td>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">바깥 주머니 대신 안쪽 주머니, 꺼낸 뒤 1분 있다 펴기</td>
+</tr>
+<tr>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">-10~0℃</td>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">사용 범위 밖(보관은 가능)</td>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">펴는 횟수를 줄이고 바깥 화면으로 확인</td>
+</tr>
+<tr style="background: #fdf3e6;">
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">-10℃ 이하</td>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">보관 범위도 벗어남</td>
+<td style="border: 1px solid #d7dee9; padding: 9px 10px;">실내에 들여 10~20분 둔 뒤 사용</td>
+</tr>
+</tbody>
+</table>
+<p style="font-size: 13px; color: #7b879a;">기준: 삼성 독일 고객지원 폴더블 안내(사용 0~35℃, 보관 -10~50℃) · 삼성디스플레이 접힘 시험(상온 25도 50만 회, 영하 20도 6만 회)</p>
+<p>표에서 -10℃는 삼성이 말한 보관 하한선이에요. 이 아래로 내려가면 보관 조건도 벗어나니까, 밤새 영하로 떨어지는 차 안이나 난방이 닿지 않는 베란다에 폰을 두는 건 그냥 피하는 게 좋아요.</p>
+
+<h2>오늘부터 바꿀 3단계, 꺼내기와 펴기와 넣기</h2>
+<p>첫 번째는 꺼내는 자리예요. 바깥 주머니보다 몸에 가까운 안쪽 주머니나 가방 안쪽이 낫습니다. 같은 2℃라도 몸에서 10cm 떨어졌는지 30cm 떨어졌는지에 따라 폰 온도는 꽤 다르게 남아요.</p>
+<p>두 번째는 펴는 동작이에요. 꺼낸 뒤 바로 펴지 말고 손으로 감싸 30초에서 1분 들고 있다가, 두 동작으로 나눠서 펴주세요. 반쯤 편 상태에서 한 번 끊고, 다음에 끝까지 여는 식이죠. 차가운 상태에서 원호를 크게 그리며 한 번에 펴는 동작이 제일 부담이 큽니다.</p>
+
+<div class="separator" style="clear: both; text-align: center;"><a href="https://mrleeshyun-cyber.github.io/links/assets/2026-12-13/g3_steps.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" src="https://mrleeshyun-cyber.github.io/links/assets/2026-12-13/g3_steps.jpg" width="100%" /></a></div>
+<p style="text-align: center; font-size: 13px; color: #7b879a;">겨울 아침 세 동작만 바꿔도 접힘 부담이 줄어듭니다</p>
+
+<p>세 번째는 넣기와 충전이에요. 실내에 들어와서 바로 급속 충전부터 시작하지 마세요. 0~35℃로 돌아온 다음에 충전하는 편이 안전해요. 무선충전은 접은 상태로 뒤판을 충전기 가운데에 맞춰야 하고요. 차가운 상태에서는 충전 속도가 늦게 느껴질 수 있는데, 그건 폰이 스스로 속도를 줄이는 거라 억지로 다른 충전기를 꽂을 필요는 없어요.</p>
+
+<h2>이건 추위 탓이 아니에요, 서비스센터에 가져가야 하는 신호</h2>
+<p>추위로 생긴 증상은 대부분 실내에서 시간이 지나면 원래대로 돌아와요. 그런데 아래 세 가지는 온도와 상관없이 생기니, 폰을 접어 두고 서비스센터에 가져가세요. 접히는 가운데에 생긴 바늘 끝만 한 검은 점, 화면 가장자리를 따라 번지는 흰 줄, 필름이 떠서 손가락에 걸리는 상태예요.</p>
+<p>필름은 임의로 떼지 마세요. 삼성도 정품 필름을 떼거나 정품이 아닌 필름을 붙이면 화면이 손상될 수 있다고 안내해요. 들뜬 필름은 서비스센터에서 교체를 받는 쪽이 낫습니다. 또 카드나 동전, 열쇠, 모래가 화면 사이에 들어간 채로 접히면 그 자리에 압력이 그대로 남아요. 겨울에 장갑을 끼면 손이 둔해져서 이런 사고가 늘어나는 것도 기억해 두세요.</p>
+
+<h2>자주 묻는 질문 3개</h2>
+<h3>영하에서 폰이 꺼졌는데 고장인가요</h3>
+<p>대부분은 배터리 보호 동작이에요. 실내에서 10~20분 두고 다시 켜 보세요. 따뜻한 곳에서도 자주 꺼진다면 배터리 노후일 수 있으니 점검을 받는 게 좋아요.</p>
+<h3>폴더블도 겨울에 충전해도 되나요</h3>
+<p>됩니다. 다만 0~35℃ 범위에서 하세요. 차 안에서 영하 상태로 충전하거나, 밖에서 보조배터리를 몇 시간씩 꽂아 두는 건 피하는 편이 좋아요.</p>
+<h3>필름이 들뜨면 그냥 떼도 되나요</h3>
+<p>안 됩니다. 폴더블 메인 화면의 필름은 화면 구성의 일부라서, 떼면 그 아래층까지 손상될 위험이 커져요. 서비스센터에서 교체하세요.</p>
+
+<p>내 폰이 지금 몇 도쯤인지 감이 안 온다면, 오늘 아침 우리 동네 기온부터 확인해 보세요. 0℃ 아래로 내려가는 날에는 펴는 동작 하나만 천천히 해도 액정 사고가 확 줄어듭니다.</p>
+
+<style>.post-body .separator, .post-body .BLOG_html_snippet { text-align: left !important; }</style>
