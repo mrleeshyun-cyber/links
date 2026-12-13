@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-13",
+      "name": "플랜젯 물기쏙 소프트 규조토 발매트 (올리브그레이)",
+      "price": "14,900원",
+      "note": "물기를 바로 빨아들이는 욕실 매트",
+      "url": "https://link.coupang.com/a/jrKZx4gzbU?subId=daily_1_percent_b",
+      "featured": true,
+      "price_note": "정가 33,500원 · 55% 할인",
+      "post": "https://www.instagram.com/p/Dg4pxhPBIOn/"
+    },
+    {
+      "date": "2026-12-13",
       "name": "카프 PTC 히팅 타이머 통풍 신발 건조기 KF-DL5",
       "price": "29,300원",
       "note": "신발 안쪽까지 데운 바람 · 두 갈래 노즐",
       "url": "https://link.coupang.com/a/jqVO7lGJxs?subId=daily_1_percent_b",
-      "featured": true,
       "post": "https://www.instagram.com/p/Dg3XZL3h8St/"
     },
     {
@@ -26,15 +35,6 @@
       "url": "https://link.coupang.com/a/jp6zkPNEjc?subId=daily_1_percent_b",
       "price_note": "정가 25,500원 · 44% 할인",
       "post": "https://www.instagram.com/p/Dg2EqzPhZTv/"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "써모스 보온보냉 테이블 포트 1.5L",
-      "price": "40,800원",
-      "note": "겨울 식탁 보온병",
-      "url": "https://link.coupang.com/a/jpfkbBGBem?subId=daily_1_percent_b",
-      "price_note": "정가 51,000원 · 20% 할인",
-      "post": "https://www.instagram.com/p/Dg0wAX5gMor/"
     }
   ],
   "updated": "2026-12-13"
