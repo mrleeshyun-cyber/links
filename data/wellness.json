@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-15",
+      "name": "드레텍 주방 전자저울 KS-738 2kg (아이보리)",
+      "price": "25,900원",
+      "note": "양념은 숟가락 대신 무게로, 1g 단위 계량",
+      "url": "https://link.coupang.com/a/ju4rTyvov6?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 33,000원 · 21% 할인",
+      "post": "https://www.instagram.com/p/Dg9yaMTqDgI/"
+    },
+    {
+      "date": "2026-12-15",
       "name": "오쿠 무선 진공포장기 OCS-VP3000 + 비닐팩 50장",
       "price": "36,570원",
       "note": "냉동 고기 겉면이 마르지 않게, 소분해 공기를 빼고 밀봉",
       "url": "https://link.coupang.com/a/jueKk7bbkO?subId=wellness_plz",
-      "featured": true,
       "price_note": "정가 175,100원 · 79% 할인 · 비닐팩 50장 + 멀티커터기 포함",
       "post": "https://www.instagram.com/p/Dg8fQ-VKmU3/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/jtqpRFcoRF?subId=wellness_plz",
       "price_note": "정가 35,000원 · 51% 할인",
       "post": "https://www.instagram.com/p/Dg7OvThq1vZ/"
-    },
-    {
-      "date": "2026-12-14",
-      "name": "필립스 데일리 핸드블렌더 3000 시리즈 HR2535/00",
-      "price": "51,490원",
-      "note": "650W 프로믹스, 계량컵·분쇄용기 포함",
-      "url": "https://link.coupang.com/a/jsAyQnCcQC?subId=wellness_plz",
-      "price_note": "정가 92,300원 · 44% 할인",
-      "post": "https://www.instagram.com/p/Dg57y0OqOMM/"
     }
   ],
   "updated": "2026-12-15"
