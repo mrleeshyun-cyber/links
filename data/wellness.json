@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-16",
+      "name": "비비고 한우사골곰탕 500g 18개",
+      "price": "19,900원",
+      "note": "겨울 국물 요리 베이스",
+      "url": "https://link.coupang.com/a/jwJp7hDkbY?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 63,000원 · 68% 할인",
+      "post": "https://www.instagram.com/wellness_plz/reel/DhAWxRMquMV/"
+    },
+    {
+      "date": "2026-12-16",
       "name": "쿠쿠 미식컬렉션 투명창 고속 열풍 순환 에어프라이어 5L",
       "price": "83,300원",
       "note": "열지 않고 상태 보면서 돌리는 에어프라이어",
       "url": "https://link.coupang.com/a/jvTB2RVNWm?subId=wellness_plz",
-      "featured": true,
       "price_note": "화이트 · 5L 대용량 · 투명창",
       "post": "https://www.instagram.com/wellness_plz/reel/Dg_EYU0KVa9/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/ju4rTyvov6?subId=wellness_plz",
       "price_note": "정가 33,000원 · 21% 할인",
       "post": "https://www.instagram.com/p/Dg9yaMTqDgI/"
-    },
-    {
-      "date": "2026-12-15",
-      "name": "오쿠 무선 진공포장기 OCS-VP3000 + 비닐팩 50장",
-      "price": "36,570원",
-      "note": "냉동 고기 겉면이 마르지 않게, 소분해 공기를 빼고 밀봉",
-      "url": "https://link.coupang.com/a/jueKk7bbkO?subId=wellness_plz",
-      "price_note": "정가 175,100원 · 79% 할인 · 비닐팩 50장 + 멀티커터기 포함",
-      "post": "https://www.instagram.com/p/Dg8fQ-VKmU3/"
     }
   ],
   "updated": "2026-12-16"
