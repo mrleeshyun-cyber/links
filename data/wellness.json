@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-18",
+      "name": "국내산 전라도 함평 전통 갓김치, 1kg",
+      "price": "9,700원",
+      "note": "HACCP 인증 · 밥·고기·쌈에 두루 어울리는 갓김치",
+      "url": "https://link.coupang.com/a/jzemjMVfYi?subId=wellness_plz",
+      "featured": true,
+      "price_note": "65% 할인 · 정가 28,500원 · 100% 국내산 재료",
+      "post": "https://www.instagram.com/wellness_plz/reel/DhEQD2SqOGG/"
+    },
+    {
       "date": "2026-12-17",
       "name": "오뚜기 옛날 참기름, 1.8L, 2개",
       "price": "44,080원",
       "note": "집밥 상비용 큰 병 2개",
       "url": "https://link.coupang.com/a/jynIZKnDzg?subId=wellness_plz",
-      "featured": true,
       "post": "https://www.instagram.com/p/DhC6xQtKtcz/"
     },
     {
@@ -26,16 +35,7 @@
       "url": "https://link.coupang.com/a/jxzctvqcA8?subId=wellness_plz",
       "price_note": "67% 할인 · 정가 63,600원 · 한 병 5,130원꼴",
       "post": "https://www.instagram.com/p/DhBqa_8KMIO/"
-    },
-    {
-      "date": "2026-12-16",
-      "name": "비비고 한우사골곰탕 500g 18개",
-      "price": "19,900원",
-      "note": "겨울 국물 요리 베이스",
-      "url": "https://link.coupang.com/a/jwJp7hDkbY?subId=wellness_plz",
-      "price_note": "정가 63,000원 · 68% 할인",
-      "post": "https://www.instagram.com/wellness_plz/reel/DhAWxRMquMV/"
     }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
