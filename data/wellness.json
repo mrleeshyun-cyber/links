@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-18",
+      "name": "휘슬러 에센 레드 실리콘 볶음스푼",
+      "price": "15,990원",
+      "note": "코팅팬에 흠집 덜 나는 실리콘 볶음스푼",
+      "url": "https://link.coupang.com/a/jz2MCVgxGK?subId=wellness_plz",
+      "featured": true,
+      "price_note": "71% 할인 · 정가 56,000원 · 실리콘 헤드 + 스테인리스 손잡이",
+      "post": "https://www.instagram.com/p/DhFgG_6KDzj/"
+    },
+    {
+      "date": "2026-12-18",
       "name": "국내산 전라도 함평 전통 갓김치, 1kg",
       "price": "9,700원",
       "note": "HACCP 인증 · 밥·고기·쌈에 두루 어울리는 갓김치",
       "url": "https://link.coupang.com/a/jzemjMVfYi?subId=wellness_plz",
-      "featured": true,
       "price_note": "65% 할인 · 정가 28,500원 · 100% 국내산 재료",
       "post": "https://www.instagram.com/wellness_plz/reel/DhEQD2SqOGG/"
     },
@@ -26,15 +35,6 @@
       "note": "집밥 상비용 큰 병 2개",
       "url": "https://link.coupang.com/a/jynIZKnDzg?subId=wellness_plz",
       "post": "https://www.instagram.com/p/DhC6xQtKtcz/"
-    },
-    {
-      "date": "2026-12-17",
-      "name": "해표 포도씨유 900ml × 4개",
-      "price": "20,520원",
-      "note": "집밥 부침·무침·볶음에 두루 쓰는 기름",
-      "url": "https://link.coupang.com/a/jxzctvqcA8?subId=wellness_plz",
-      "price_note": "67% 할인 · 정가 63,600원 · 한 병 5,130원꼴",
-      "post": "https://www.instagram.com/p/DhBqa_8KMIO/"
     }
   ],
   "updated": "2026-12-18"
