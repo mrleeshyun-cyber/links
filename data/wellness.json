@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-20",
+      "name": "곰곰 맥반석 구운란, 15구, 1개",
+      "price": "7,090원",
+      "note": "이미 구워져 껍질만 까면 되는 국산 구운란 15구",
+      "url": "https://link.coupang.com/a/jCypstYIY8?subId=wellness_plz",
+      "featured": true,
+      "price_note": "11% 할인 · 정가 7,990원 · 로켓프레시 · 국산 달걀 100%",
+      "post": "https://www.instagram.com/wellness_plz/reel/DhJY-ktqof6/"
+    },
+    {
       "date": "2026-12-19",
       "name": "햇반 잡곡밥 210g, 16개",
       "price": "16,580원",
       "note": "현미·흑미·보리가 들어간 상온 보관 잡곡밥",
       "url": "https://link.coupang.com/a/jBHT8XjG3M?subId=wellness_plz",
-      "featured": true,
       "price_note": "52% 할인 · 정가 34,560원 · 현미·흑미·보리 잡곡밥",
       "post": "https://www.instagram.com/wellness_plz/reel/DhIE8QPqlqf/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/jASxMZDk4a?subId=wellness_plz",
       "price_note": "42% 할인 · 정가 12,200원 · 10개입 2개(총 20개)",
       "post": "https://www.instagram.com/wellness_plz/reel/DhGzPGDqP_n/"
-    },
-    {
-      "date": "2026-12-18",
-      "name": "휘슬러 에센 레드 실리콘 볶음스푼",
-      "price": "15,990원",
-      "note": "코팅팬에 흠집 덜 나는 실리콘 볶음스푼",
-      "url": "https://link.coupang.com/a/jz2MCVgxGK?subId=wellness_plz",
-      "price_note": "71% 할인 · 정가 56,000원 · 실리콘 헤드 + 스테인리스 손잡이",
-      "post": "https://www.instagram.com/p/DhFgG_6KDzj/"
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
