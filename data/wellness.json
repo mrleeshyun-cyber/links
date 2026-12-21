@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-21",
+      "name": "이지쿠커 붕어빵팬 4구, 22cm, 1개",
+      "price": "23,900원",
+      "note": "약불에 앞뒤로 뒤집어 굽는 4구 붕어빵팬",
+      "url": "https://link.coupang.com/a/jE1zdN6gXk?subId=wellness_plz",
+      "featured": true,
+      "price_note": "52% 할인 · 정가 49,900원 · 4구 22cm",
+      "post": "https://www.instagram.com/wellness_plz/reel/DhNODEnqi5D/"
+    },
+    {
+      "date": "2026-12-21",
       "name": "마이셰프 THE 푸짐한 소고기 샤브샤브 밀키트 2인분, 835g",
       "price": "13,420원",
       "note": "고기·채소 푸짐한 2인분 샤브샤브 밀키트",
       "url": "https://link.coupang.com/a/jEcca353yS?subId=wellness_plz",
-      "featured": true,
       "price_note": "로켓프레시 · 조리예 15분 · 2인분",
       "post": "https://www.instagram.com/wellness_plz/reel/DhL8TDMqS-S/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/jDmQPwFLJQ?subId=wellness_plz",
       "price_note": "65% 할인 · 정가 36,600원 · 된장 58% · 500g 6통",
       "post": "https://www.instagram.com/p/DhKpm1cKad_/"
-    },
-    {
-      "date": "2026-12-20",
-      "name": "곰곰 맥반석 구운란, 15구, 1개",
-      "price": "7,090원",
-      "note": "이미 구워져 껍질만 까면 되는 국산 구운란 15구",
-      "url": "https://link.coupang.com/a/jCypstYIY8?subId=wellness_plz",
-      "price_note": "11% 할인 · 정가 7,990원 · 로켓프레시 · 국산 달걀 100%",
-      "post": "https://www.instagram.com/wellness_plz/reel/DhJY-ktqof6/"
     }
   ],
   "updated": "2026-12-21"
