@@ -11,11 +11,20 @@
   "items": [
     {
       "date": "2026-12-22",
+      "name": "샘표 밸런스죽 동지 찹쌀통팥죽, 420g, 4개",
+      "price": "10,800원",
+      "note": "통팥을 저온에서 직접 삶은 동지 찹쌀통팥죽",
+      "url": "https://link.coupang.com/a/jGGmETC4qq?subId=wellness_plz",
+      "featured": true,
+      "price_note": "61% 할인 · 정가 27,920원 · 420g 4개",
+      "post": "https://www.instagram.com/wellness_plz/reel/DhPzABjq-pc/"
+    },
+    {
+      "date": "2026-12-22",
       "name": "레꼴뜨 무선 캡슐 커터 본느 초퍼 RCP-7 (크림화이트)",
       "price": "92,000원",
       "note": "유리 용기에 넣고 버튼만 누르면 되는 무선 초퍼 (칼날 3종 + 거품기 날)",
       "url": "https://link.coupang.com/a/jFQ9XPzYEm?subId=wellness_plz",
-      "featured": true,
       "price_note": "28% 할인 · 정가 129,000원 · 20,000RPM · 유리 용기",
       "post": "https://www.instagram.com/p/DhOhOGvq2mD/"
     },
@@ -27,15 +36,6 @@
       "url": "https://link.coupang.com/a/jE1zdN6gXk?subId=wellness_plz",
       "price_note": "52% 할인 · 정가 49,900원 · 4구 22cm",
       "post": "https://www.instagram.com/wellness_plz/reel/DhNODEnqi5D/"
-    },
-    {
-      "date": "2026-12-21",
-      "name": "마이셰프 THE 푸짐한 소고기 샤브샤브 밀키트 2인분, 835g",
-      "price": "13,420원",
-      "note": "고기·채소 푸짐한 2인분 샤브샤브 밀키트",
-      "url": "https://link.coupang.com/a/jEcca353yS?subId=wellness_plz",
-      "price_note": "로켓프레시 · 조리예 15분 · 2인분",
-      "post": "https://www.instagram.com/wellness_plz/reel/DhL8TDMqS-S/"
     }
   ],
   "updated": "2026-12-22"
