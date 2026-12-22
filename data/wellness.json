@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-23",
+      "name": "ZVP 항균 TPU 사각 도마 대형 (커피색)",
+      "price": "14,900원",
+      "note": "물이 스며들지 않는 TPU 도마, 칼집이 나도 냄새가 배지 않아요",
+      "url": "https://link.coupang.com/a/jHwjXifua4?subId=wellness_plz",
+      "featured": true,
+      "price_note": "44% 할인 · 정가 26,800원 · 항균 TPU · 식기세척기 가능",
+      "post": "https://www.instagram.com/p/DhRGiJpKDT0/"
+    },
+    {
       "date": "2026-12-22",
       "name": "샘표 밸런스죽 동지 찹쌀통팥죽, 420g, 4개",
       "price": "10,800원",
       "note": "통팥을 저온에서 직접 삶은 동지 찹쌀통팥죽",
       "url": "https://link.coupang.com/a/jGGmETC4qq?subId=wellness_plz",
-      "featured": true,
       "price_note": "61% 할인 · 정가 27,920원 · 420g 4개",
       "post": "https://www.instagram.com/wellness_plz/reel/DhPzABjq-pc/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/jFQ9XPzYEm?subId=wellness_plz",
       "price_note": "28% 할인 · 정가 129,000원 · 20,000RPM · 유리 용기",
       "post": "https://www.instagram.com/p/DhOhOGvq2mD/"
-    },
-    {
-      "date": "2026-12-21",
-      "name": "이지쿠커 붕어빵팬 4구, 22cm, 1개",
-      "price": "23,900원",
-      "note": "약불에 앞뒤로 뒤집어 굽는 4구 붕어빵팬",
-      "url": "https://link.coupang.com/a/jE1zdN6gXk?subId=wellness_plz",
-      "price_note": "52% 할인 · 정가 49,900원 · 4구 22cm",
-      "post": "https://www.instagram.com/wellness_plz/reel/DhNODEnqi5D/"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
