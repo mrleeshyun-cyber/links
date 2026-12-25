@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2026-12-25",
+      "name": "마쿠텍 보온 주전자 갈라 1L 레드",
+      "price": "45,500원",
+      "note": "코드 없이 식탁 위에 두는 보온보냉 주전자 · 유리 내병 1L",
+      "url": "https://link.coupang.com/a/jLGYkfsSEm?subId=wellness_plz",
+      "featured": true,
+      "price_note": "이중 진공 유리 내병 · 보온 12시간 · 보냉 24시간 (제조사 안내 기준)",
+      "post": "https://www.instagram.com/wellness_plz/reel/DhXlsE0qy8-/"
+    },
+    {
       "date": "2026-12-24",
       "name": "바겐슈타이거 인덕션 IH 미니팟 편수냄비 16cm",
       "price": "13,340원",
       "note": "1~2인분 라면·찌개에 딱 맞는 16cm 편수 미니팟 · 3중 바닥 스테인리스",
       "url": "https://link.coupang.com/a/jJ0Cn7tBzo?subId=wellness_plz",
-      "featured": true,
       "price_note": "5% 할인 (정가 14,050원) · 로켓배송",
       "post": "https://www.instagram.com/wellness_plz/reel/DhU9-7zqSwC/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/jIlhhFCPqm?subId=wellness_plz",
       "price_note": "28% 할인 (정가 25,920원)",
       "post": "https://www.instagram.com/wellness_plz/reel/DhSX2HAqKpN/"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "ZVP 항균 TPU 사각 도마 대형 (커피색)",
-      "price": "14,900원",
-      "note": "물이 스며들지 않는 TPU 도마, 칼집이 나도 냄새가 배지 않아요",
-      "url": "https://link.coupang.com/a/jHwjXifua4?subId=wellness_plz",
-      "price_note": "44% 할인 · 정가 26,800원 · 항균 TPU · 식기세척기 가능",
-      "post": "https://www.instagram.com/p/DhRGiJpKDT0/"
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
