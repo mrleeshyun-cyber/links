@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2027-01-01",
+      "name": "올끌레어 5in1 실리콘 텀블러 세척솔, 1개, 쿨그레이",
+      "price": "5,080원",
+      "note": "텀블러 바닥·틈새까지 한 자루 · 5가지 솔",
+      "url": "https://link.coupang.com/a/jXhFwJiYCa?subId=daily_1_percent_b",
+      "featured": true,
+      "price_note": "정가 12,470원 · 59% 할인",
+      "post": "https://www.instagram.com/daily_1_percent_b/reel/DhpjCd1B-_O/"
+    },
+    {
       "date": "2026-12-31",
       "name": "미소홈 가습기 물통 청소솔 3종 세트",
       "price": "11,900원",
       "note": "긴 실리콘 솔 · 틈새 솔 · 행주 1장, 가습기 세척 3종 세트",
       "url": "https://link.coupang.com/a/jVCM9Rm2ii?subId=daily_1_percent_b",
-      "featured": true,
       "price_note": "정가 13,900원 · 14% 할인",
       "post": "https://www.instagram.com/daily_1_percent_b/reel/Dhm_S1lgmu0/"
     },
@@ -27,16 +36,7 @@
       "url": "https://link.coupang.com/a/jTYuy3P9l6?subId=daily_1_percent_b",
       "price_note": "로켓배송",
       "post": "https://www.instagram.com/daily_1_percent_b/reel/Dhkb4OJBa_N/"
-    },
-    {
-      "date": "2026-12-29",
-      "name": "윗클 3중합지 무형광 탈취 물걸레 청소포 130gsm, 30매, 4개",
-      "price": "21,600원",
-      "note": "1팩 30매 · 양면 사용 · 편백잎·계피 추출물",
-      "url": "https://link.coupang.com/a/jSjq8Z1i3g?subId=daily_1_percent_b",
-      "price_note": "32% 할인 (정가 32,000원) · 3중 합지 130gsm · 30×20cm",
-      "post": "https://www.instagram.com/daily_1_percent_b/reel/Dhh1zr2h3TE/"
     }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
