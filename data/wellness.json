@@ -10,12 +10,21 @@
   "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": [
     {
+      "date": "2027-01-02",
+      "name": "도파밍 자석 렌지가드 인덕션 가드 실리콘 기름튐 방지 가림막, 1개, 그레이",
+      "price": "25,900원",
+      "note": "자석으로 붙이는 실리콘 렌지가드 · 접어서 보관",
+      "url": "https://link.coupang.com/a/jYXab2oGDQ?subId=wellness_plz",
+      "featured": true,
+      "price_note": "정가 59,000원 · 56% 할인",
+      "post": "https://www.instagram.com/wellness_plz/reel/DhsI3wHq9Ds/"
+    },
+    {
       "date": "2027-01-01",
       "name": "바겐슈타이거 무연마 드레인 스텐304 타공채반박스 3PCS, 1개, 스테인리스 스틸",
       "price": "25,900원",
       "note": "채소 씻고 물 빼기 한 번에 · 3PCS(본체+채반+뚜껑)",
       "url": "https://link.coupang.com/a/jXhC21NDOe?subId=wellness_plz",
-      "featured": true,
       "post": "https://www.instagram.com/wellness_plz/reel/DhpjSV3qNOK/"
     },
     {
@@ -26,16 +35,7 @@
       "url": "https://link.coupang.com/a/jVCIAgZkya?subId=wellness_plz",
       "price_note": "정가 31,000원 · 51% 할인",
       "post": "https://www.instagram.com/wellness_plz/reel/Dhm--ZwK9bi/"
-    },
-    {
-      "date": "2026-12-30",
-      "name": "마르쿠진 셰프큐브 실리콘 냉동소분용기 4구, 1개",
-      "price": "14,900원",
-      "note": "냉동 소분 칸막이 큐브 · 한 칸 250ml × 4칸 · 실리콘 바디",
-      "url": "https://link.coupang.com/a/jTYrUdIK5c?subId=wellness_plz",
-      "price_note": "정가 20,900원 · 28% 할인",
-      "post": "https://www.instagram.com/wellness_plz/reel/DhkbMZVKpI7/"
     }
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
